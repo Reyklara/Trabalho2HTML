@@ -1,0 +1,96 @@
+.aa{
+    display: flex;
+    margin-left: 20%;
+    margin-top: 10%;
+}
+.aaa{
+    margin-top: 5%;
+}
+
+.aaaa{
+    margin-left: 3%;
+    border: 2px solid gainsboro;
+    border-radius: 5px;
+    width: 24%;
+    height: 340px;
+    
+}
+.a2{
+    font-size: 60px;
+    color: green;
+    margin-top: 2%;
+}
+.a1{
+    font-size: 20px;
+    margin-top: 10px;
+}
+.aa1{
+    font-size: 20px;
+}
+.a3{
+    width: 300px;
+    height: 50px;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-left: 10%;
+    border: 2px solid gainsboro;
+    font-size: 16px;
+    padding-left: 2%;
+}
+.a4{
+    width: 300px;
+    height: 50px;
+    border-radius: 5px;
+    font-size: 20px;
+    background-color: darkgreen;
+    color: white;
+    margin-top: 10px;
+    margin-left: 10%;
+    border: 2px solid gainsboro;
+}
+
+.a5{
+    color: green;
+    text-align: center;
+    margin-top: 5%;
+}
+.a6{
+    margin-top: 5%;
+    width: 300px;
+    text-align: center;
+}
+.a7{
+    width: 170px;
+    height: 30px;
+    border-radius: 5px;
+    color: white;
+    background-color: darkcyan;
+    font-size: 20px;
+    margin-left: 27%;
+    margin-top: 5%;
+    border: 2px solid gainsboro;
+    text-align: center;
+    padding-top: 10px;
+    
+}
+a{
+    text-decoration: none;
+}
+    
+
+.a8{
+    margin-top: 20%;
+    margin-left: 22%;
+    font-weight: bold;
+    font-size: 17px;
+}
+.a88{
+    margin-left: 5px;
+    font: normal;
+    font-size: 20px;
+}
+.a9{
+    margin-left: 22%;
+    font-size: 17px;
+}
+
